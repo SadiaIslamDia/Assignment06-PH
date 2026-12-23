@@ -7,6 +7,8 @@ import Stats from "./components/Stats";
 import ToolsSection from "./components/ToolsSection";
 import Steps from "./components/Steps";
 import Pricing from "./components/Pricing";
+import CTA from "./components/CTA";
+import Footer from "./components/Footer";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -55,6 +57,8 @@ function App() {
       />
       <Steps />
       <Pricing />
+      <CTA />
+      <Footer />
       <ToastContainer position="top-right" autoClose={2500} />
     </div>
   );
