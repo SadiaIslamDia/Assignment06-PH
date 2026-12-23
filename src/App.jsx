@@ -5,6 +5,8 @@ import Navbar from "./components/Navbar";
 import Banner from "./components/Banner";
 import Stats from "./components/Stats";
 import ToolsSection from "./components/ToolsSection";
+import Steps from "./components/Steps";
+import Pricing from "./components/Pricing";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -51,6 +53,8 @@ function App() {
         onRemoveFromCart={handleRemoveFromCart}
         onCheckout={handleCheckout}
       />
+      <Steps />
+      <Pricing />
       <ToastContainer position="top-right" autoClose={2500} />
     </div>
   );
