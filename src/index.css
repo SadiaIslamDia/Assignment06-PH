@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@layer base {
+  body {
+    font-family: "Manrope", sans-serif;
+    color: #101727;
+    background-color: #ffffff;
+  }
+}
+
+.bg-brand-gradient {
+  background: linear-gradient(90deg, #4f39f6 0%, #9514fa 100%);
+}
+
+.text-brand-gradient {
+  background: linear-gradient(90deg, #4f39f6 0%, #9514fa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
